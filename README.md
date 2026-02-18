@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Marcos Paulo
 
-<!--
-**marcosp46/marcosp46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Front-End Developer**  
+🇧🇷 Brazil
 
-Here are some ideas to get you started:
+Student with experience in **front-end development**, constantly improving skills in **JavaScript** and **CSS (Bootstrap)**. Focused on writing **clean, organized, and semantic code**, with good versioning practices and **standardized commits**. I have **intermediate English** and experience in developing **projects** focused on **solving real-world problems**, applying practical concepts of **technology** and **usability**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 Where to find me
+
+<p align="left">
+  <a href="https://github.com/marcosp46">
+    <img src="https://img.shields.io/badge/GitHub-marcosp46-181717?style=for-the-badge&logo=github" />
+  </a>
+<br>
+  <a href="https://instagram.com/marcos.paulo00c">
+    <img src="https://img.shields.io/badge/Instagram-@marcos.paulo00c-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+
+### DevOps & Tools
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
