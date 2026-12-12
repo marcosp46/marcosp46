@@ -3,7 +3,7 @@
 🚀 **Front-End Developer**  
 🇧🇷 Brazil
 
-Student with experience in **front-end development**, constantly improving skills in **JavaScript** and **CSS (Bootstrap)**. Focused on writing **clean, organized, and semantic code**, with good versioning practices and **standardized commits**. I have **intermediate English** and experience in developing **projects** focused on **solving real-world problems**, applying practical concepts of **technology** and **usability**.
+Systems Development Technician currently pursuing a degree in Computer Engineering, with hands-on experience in Python, C, and C++. Focused on writing **clean, organized, and semantic code**, with good versioning practices and **standardized commits**. I have **intermediate English** and experience in developing **projects** focused on **solving real-world problems**, applying practical concepts of **technology** and **usability**.
 
 ---
 
