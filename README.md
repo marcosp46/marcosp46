@@ -10,11 +10,11 @@
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/marcosp46">
-    <img src="https://img.shields.io/badge/GitHub-marcosp46-181717?style=for-the-badge&logo=github" />
+  <a href="mailto:marcosfcp46@gmail.com">
+    <img src="https://img.shields.io/badge/Email-marcosfcp46%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/marcos.paulo00c">
-    <img src="https://img.shields.io/badge/Instagram-@marcos.paulo00c-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-@marcos.paulo00c-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
