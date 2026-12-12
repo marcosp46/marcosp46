@@ -25,8 +25,8 @@
 ### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-3178C6?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-20232A?style=for-the-badge&logo=c++)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 
 ### DevOps & Tools
 
