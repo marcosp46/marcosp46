@@ -24,7 +24,7 @@
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-3178C6?style=for-the-badge&logo=typescript)
 ![C++](https://img.shields.io/badge/C++-20232A?style=for-the-badge&logo=react)
 
